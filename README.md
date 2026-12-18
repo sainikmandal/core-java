@@ -28,7 +28,7 @@ core-java/
 
 - `vol1/` and `vol2/` correspond to the two volumes.
 - Each chapter directory is named `chNN-short-title`.
-- Java sources live under `src/` in each chapter, using packages like `vol1.ch03.topic`.
+- Java sources live under `src/` in each chapter, using packages like `ch03.topic`.
 - Compiled classes go to `out/` in the chapter directory and are git-ignored.
 - Every chapter is self-contained and can be compiled and run independently.
 
@@ -55,8 +55,8 @@ From a chapter directory, compile into `out/` and run by fully qualified class n
 
 ```
 cd vol1/ch03-fundamental-programming-structures
-javac -d out src/vol1/ch03/hello/HelloWorld.java
-java -cp out vol1.ch03.hello.HelloWorld
+javac -d out src/ch03/hello/HelloWorld.java
+java -cp out ch03.hello.HelloWorld
 ```
 
 Compile every file in a chapter at once:
@@ -68,5 +68,5 @@ javac -d out $(find src -name "*.java")
 Run a single file without a separate compile step:
 
 ```
-java src/vol1/ch03/hello/HelloWorld.java
+java src/ch03/hello/HelloWorld.java
 ```
