@@ -1,6 +1,6 @@
-package ch03.hello;
+package hello;
 
-public class HelloWorld {
+public class FirstSample {
     public static void main(String[] args) {
         System.out.println("Hello, World!");
     }
